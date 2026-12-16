@@ -37,6 +37,12 @@ Then ask your agent:
 
 Source availability varies; keep uncertainty and distinct identities clear.
 
+## Try it on Glama
+
+DeepSearch is listed as a [Glama MCP connector](https://glama.ai/mcp/connectors/app.deepsearch/deepsearch).
+On Glama you can browse the tool definitions and quality score, check endpoint
+health, and test the server online with MCP Inspector before installing it.
+
 ## Tools
 
 The hosted developer endpoint exposes the following tools (verified 20 October 2026).
