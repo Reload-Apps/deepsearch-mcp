@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: DeepSearch API docs
+    url: https://deepsearch.app/api/docs#mcp
+    about: Endpoint, auth, and tool reference

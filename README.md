@@ -1,17 +1,47 @@
-# Deep Search MCP Server
+# DeepSearch MCP Server
 
-Research public information with your Deep Search account. Compare candidate matches,
-build sourced reports, research companies and vehicles, and inspect public image
-appearances. Source availability varies; keep uncertainty and distinct identities clear.
+[![GitHub stars](https://img.shields.io/github/stars/Reload-Apps/deepsearch-mcp?style=social)](https://github.com/Reload-Apps/deepsearch-mcp/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-app.deepsearch-blue)](https://registry.modelcontextprotocol.io/?q=app.deepsearch)
 
-Deep Search is a **hosted remote MCP server**. There is nothing to install or run: point
+**Give your AI agent the ability to research people, companies, and vehicles from public sources — with sources attached.**
+
+Ask Claude, Cursor, or any MCP client to look up a person by name, phone, email, or username;
+compare candidate matches instead of guessing; then build a sourced report you can verify.
+Also included: company research, reverse image search, and VIN lookup.
+
+DeepSearch is a **hosted remote MCP server**. There is nothing to install or run: point
 your client at `https://deepsearch.app/api/mcp` and authorize.
 
 - **Endpoint:** `https://deepsearch.app/api/mcp`
 - **Transport:** Streamable HTTP (stateless)
 - **Protocol:** MCP `2025-06-18`
-- **Auth:** OAuth 2.1 (dynamic client registration) or an API key as `Authorization: Bearer dsk_…`
+- **Auth:** OAuth 2.1 (dynamic client registration) or an API key as a Bearer token
 - **Docs:** https://deepsearch.app/api/docs#mcp
+
+## Try it in 30 seconds
+
+```bash
+claude mcp add --transport http deepsearch https://deepsearch.app/api/mcp
+```
+
+Then ask your agent:
+
+- "Find public profiles for the person behind this email and compare the candidates."
+- "Build a sourced dossier on this candidate match — keep uncertain claims marked."
+- "Research this company: legal entity, jurisdiction, and public footprint."
+- "Where else does this photo appear in public sources?"
+- "Look up this VIN and summarize the available records."
+
+> If DeepSearch saves you a manual search, starring this repo helps other builders find it.
+
+Source availability varies; keep uncertainty and distinct identities clear.
+
+## Try it on Glama
+
+DeepSearch is listed as a [Glama MCP connector](https://glama.ai/mcp/connectors/app.deepsearch/deepsearch).
+On Glama you can browse the tool definitions and quality score, check endpoint
+health, and test the server online with MCP Inspector before installing it.
 
 ## Tools
 
@@ -187,3 +217,13 @@ People can remove themselves at https://deepsearch.app/remove-my-info.
 
 MIT — see [LICENSE](./LICENSE). The hosted service itself is proprietary; this repository
 covers the Cursor plugin, Claude Code plugin, MCP Registry manifest, documentation, and client configuration.
+
+## Support this project
+
+Stars are how builders discover MCP servers on GitHub. If you try DeepSearch,
+please star this repo and share one prompt that worked for you in
+[Discussions](https://github.com/Reload-Apps/deepsearch-mcp/discussions) — real
+examples help the next person more than any marketing copy.
+
+Found a broken config, a missing client, or a docs gap? Issues and PRs are
+welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
