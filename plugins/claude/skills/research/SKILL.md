@@ -1,10 +1,10 @@
 ---
 name: research
-description: Find distinct companies, build a sourced company report, or research a vehicle VIN using the Deep Search connector. Use for business identity and vehicle evidence requests; this version does not provide general web or coding research.
+description: Find distinct companies, build a sourced company report, or research a vehicle VIN using the DeepSearch connector. Use for business identity and vehicle evidence requests; this version does not provide general web or coding research.
 ---
 
-Use the connected Deep Search account. In chat and Cowork, the user connects
-Deep Search from the plugin's Connectors tab; in Claude Code, use `/mcp` to
+Use the connected DeepSearch account. In chat and Cowork, the user connects
+DeepSearch from the plugin's Connectors tab; in Claude Code, use `/mcp` to
 authenticate. If tools are unavailable, explain how to connect. Never request
 passwords, API keys or tokens in the conversation.
 
