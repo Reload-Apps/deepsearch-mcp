@@ -4,11 +4,11 @@ description: Find distinct companies, build a sourced company report, or researc
 ---
 
 Use the connected DeepSearch account. In chat and Cowork, the user connects
-DeepSearch from the plugin's Connectors tab; in Claude Code, use `/mcp` to
-authenticate. If tools are unavailable, explain how to connect. Never request
-passwords, API keys or tokens in the conversation.
+DeepSearch from the plugin's Connectors tab; in Claude Code, they sign in from
+the list of MCP servers. If tools are unavailable, explain how to connect.
+Never request passwords, API keys or tokens in the conversation.
 
-Installing, connecting, or asking what the plugin does is not a request to run
+Adding or connecting the plugin, or asking what it does, is not a request to run
 research. Explain that research may consume existing included usage. Run the
 requested research without adding unrelated lookups; never buy credits, change
 plans, or claim a remaining balance that the connector has not returned.

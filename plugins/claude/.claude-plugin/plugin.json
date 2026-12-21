@@ -1,7 +1,7 @@
 {
   "name": "deepsearch",
   "displayName": "DeepSearch",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "description": "Find companies, build sourced company reports, and research vehicle VINs with your existing DeepSearch account.",
   "author": { "name": "DeepSearch", "url": "https://deepsearch.app" },
@@ -10,6 +10,6 @@
   "supportUrl": "https://deepsearch.app/contact",
   "privacyPolicyUrl": "https://deepsearch.app/privacy",
   "termsOfServiceUrl": "https://deepsearch.app/terms",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["research", "companies", "vehicles", "sources"]
 }

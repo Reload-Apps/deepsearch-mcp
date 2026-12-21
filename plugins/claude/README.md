@@ -5,28 +5,15 @@ VIN from Claude. DeepSearch uses public evidence and your existing DeepSearch
 account. Research may consume your included usage; this plugin cannot purchase
 credits, subscribe, or top up an account.
 
-This version is **0.1.1**. The package uses the same MIT license as
-DeepSearch's public SDKs. General web research and coding workflows are not
-capabilities of this version. Directory submission, approval and publication
-are tracked separately from availability of this source package.
+This version is **0.1.2**. The package uses the same MIT license as
+DeepSearch's public SDKs. It does not do general web research or coding work.
 
 ## Connect and use
 
-Add DeepSearch from Claude's plugin directory when the listing is available.
-For private testing, upload the prepared ZIP in Claude under Customize > Plugins
-> Add > Upload plugin. Open its Connectors tab, add or connect DeepSearch, and
-sign in through the DeepSearch OAuth page. Team or Enterprise administrators
-may need to add the connector before members can connect their own accounts.
-
-For local Claude Code testing, from this plugin folder:
-
-```sh
-claude plugin validate .
-claude --plugin-dir .
-```
-
-Use `/mcp` to connect the `deepsearch` server. The skill is
-`/deepsearch:research`. No API key belongs in the plugin files or conversation.
+Add DeepSearch from Claude's plugin directory. Open the plugin's Connectors tab,
+connect DeepSearch, and sign in on the DeepSearch page that opens. Team or
+Enterprise administrators may need to add the connector before members can
+connect their own accounts. Then ask for the research you need in plain words.
 
 Examples:
 
@@ -51,8 +38,8 @@ service's terms and applicable law when using public evidence.
 Research inputs are sent to DeepSearch and its research providers. The service
 can retain account, usage, request-recovery and research records as described in
 the [privacy policy](https://deepsearch.app/privacy). Do not include secrets in
-queries. The package itself contains no credentials, local executable server,
-hooks or background jobs.
+your requests. The plugin contains one skill, an icon and the address of the
+DeepSearch connector. It runs no program on your computer.
 
 [Setup documentation](https://deepsearch.app/api/docs/directory-connectors) ·
 [Support](https://deepsearch.app/contact) ·
