@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "deepsearch",
+  "version": "2.0.0",
+  "description": "Research public topics, people, companies, images, addresses and vehicles with sourced reports from DeepSearch.",
+  "author": {
+    "name": "DeepSearch",
+    "url": "https://deepsearch.app"
+  },
+  "homepage": "https://deepsearch.app",
+  "repository": "https://github.com/Reload-Apps/deepsearch-mcp",
+  "license": "MIT",
+  "keywords": [
+    "people-search",
+    "company-research",
+    "reverse-image",
+    "vin-lookup",
+    "address-lookup",
+    "mcp"
+  ]
+}
