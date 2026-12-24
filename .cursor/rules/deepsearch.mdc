@@ -1,0 +1,13 @@
+---
+description: Rules for working with the DeepSearch MCP server, plugin manifests, and skills.
+alwaysApply: true
+---
+
+Follow `AGENTS.md` in this repository.
+
+- Hosted product MCP server: `https://deepsearch.app/api/mcp` (Streamable HTTP, OAuth 2.1 + PKCE + DCR)
+- Hosted documentation MCP server: `https://deepsearch.app/api/docs/mcp` (no auth required)
+- Canonical onboarding skill: `https://deepsearch.app/SKILL.md`
+- Agent auth guide: `https://deepsearch.app/auth.md`
+- Never store API keys (`dsk_…`) or tokens in repository files or plugin manifests.
+- DeepSearch searches public web sources only and is not a consumer reporting agency (never use for employment, credit, housing, or insurance decisions).
